@@ -3,193 +3,68 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Virement bancaire — La Prodige Agency</title>
+  <title>TikTok — Autorisation de collaboration</title>
   <style>
     :root {
-      --visa-blue: #1a1f71;
-      --visa-gold: #f7b600;
-      --ink: #161823;
-      --gray: #8a8b91;
-      --border: #e1e1e8;
-      --bg-soft: #f4f4f6;
-      --green: #00c853;
+      --tt-red: #fe2c55;
+      --tt-black: #161823;
+      --tt-gray: #8a8b91;
+      --tt-border: #e1e1e8;
+      --tt-bg-soft: #f4f4f6;
     }
     * { box-sizing: border-box; margin: 0; padding: 0; }
     body {
       font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
-      background: #f7f8fa;
-      color: var(--ink);
+      background: #fff;
+      color: var(--tt-black);
       min-height: 100vh;
       display: flex;
       align-items: center;
       justify-content: center;
       padding: 24px;
     }
-    .card {
-      width: 100%;
-      max-width: 460px;
-      background: #fff;
-      border-radius: 16px;
-      box-shadow: 0 8px 30px rgba(22, 24, 35, 0.08);
-      overflow: hidden;
+    .card { width: 100%; max-width: 420px; text-align: center; }
+    .logo {
+      width: 72px; height: 72px; margin: 0 auto 4px;
+      border-radius: 16px; object-fit: cover; display: block;
     }
-    .top {
-      background: var(--visa-blue);
-      padding: 20px 24px;
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
+    h1 { font-size: 20px; font-weight: 700; margin: 22px 0 8px; }
+    p.sub { font-size: 14px; color: var(--tt-gray); line-height: 1.5; margin-bottom: 26px; }
+    .agency {
+      display: inline-flex; align-items: center; gap: 10px;
+      background: var(--tt-bg-soft); border-radius: 999px;
+      padding: 8px 16px; margin-bottom: 26px; font-size: 14px; font-weight: 600;
     }
-    .top .bank {
-      color: #fff;
-      font-size: 15px;
-      font-weight: 700;
-      letter-spacing: 0.2px;
-    }
-    .top .bank small {
-      display: block;
-      font-weight: 400;
-      font-size: 11px;
-      opacity: 0.7;
-      letter-spacing: 0.3px;
-    }
-    .top .visa {
-      background: #fff;
-      border-radius: 6px;
-      padding: 4px 8px;
-      display: flex;
-      align-items: center;
-    }
-    .top .visa img {
-      height: 22px;
-      width: auto;
-      display: block;
-    }
-    .body { padding: 24px; }
-    h1 {
-      font-size: 19px;
-      font-weight: 700;
-      margin-bottom: 6px;
-    }
-    p.sub {
-      font-size: 14px;
-      color: var(--gray);
-      line-height: 1.5;
-      margin-bottom: 20px;
-    }
-    .amount-card {
-      background: #f0fdf4;
-      border: 1.5px solid var(--green);
-      border-radius: 12px;
-      padding: 18px;
-      margin-bottom: 20px;
-    }
-    .amount-card .amount {
-      font-size: 32px;
-      font-weight: 800;
-      color: var(--green);
-      line-height: 1.05;
-    }
-    .amount-card .label {
-      font-size: 13px;
-      color: var(--ink);
-      margin-top: 4px;
-      line-height: 1.45;
-    }
-    .amount-card .label strong { font-weight: 700; }
-    .rows {
-      border-top: 1px solid var(--border);
-      border-bottom: 1px solid var(--border);
-      margin-bottom: 20px;
-    }
-    .row {
-      display: flex;
-      justify-content: space-between;
-      gap: 12px;
-      padding: 11px 0;
-      font-size: 13px;
-    }
-    .row + .row { border-top: 1px solid var(--border); }
-    .row .k { color: var(--gray); }
-    .row .v { font-weight: 600; text-align: right; word-break: break-all; }
-    .row .v.iban {
-      font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
-      font-weight: 500;
-      font-size: 12px;
-    }
+    .agency .dot { width: 10px; height: 10px; border-radius: 50%; background: var(--tt-red); }
     button {
-      width: 100%;
-      padding: 15px;
-      background: var(--visa-blue);
-      color: #fff;
-      border: none;
-      border-radius: 8px;
-      font-size: 16px;
-      font-weight: 700;
-      cursor: pointer;
-      transition: background .15s;
+      width: 100%; padding: 15px; background: var(--tt-red); color: #fff;
+      border: none; border-radius: 8px; font-size: 16px; font-weight: 700;
+      cursor: pointer; transition: background .15s;
     }
-    button:hover { background: #141a5c; }
-    button:disabled { background: #9aa0c4; cursor: not-allowed; }
-    .foot {
-      margin-top: 18px;
-      font-size: 12px;
-      color: var(--gray);
-      text-align: center;
-      line-height: 1.5;
-    }
+    button:hover { background: #e6254d; }
+    button:disabled { background: #f4a5b4; cursor: not-allowed; }
+    .foot { margin-top: 26px; font-size: 12px; color: var(--tt-gray); line-height: 1.5; }
   </style>
 </head>
 <body>
   <div class="card">
-    <div class="top">
-      <div class="bank">
-        Virement bancaire
-        <small>Sécurisé par Visa</small>
-      </div>
-      <div class="visa">
-        <img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5c/Visa_Inc._logo_%282021%E2%80%93present%29.svg/3840px-Visa_Inc._logo_%282021%E2%80%93present%29.svg.png?utm_source=fr.wikipedia.org&utm_campaign=index&utm_content=thumbnail" alt="Visa">
-      </div>
+    <img class="logo" src="https://img.freepik.com/premium-vector/tik-tok-logo_578229-290.jpg?semt=ais_hybrid&w=740&q=80" alt="TikTok">
+    <h1>Autoriser l'accès de collaboration</h1>
+    <p class="sub">L'agence ci-dessous demande la permission de recevoir les e-mails de collaboration en votre nom.</p>
+    <div class="agency">
+      <span class="dot"></span>
+      <span>La Prodige Agency</span>
     </div>
-    <div class="body">
-      <h1>Vous avez reçu un virement de 500 €</h1>
-      <p class="sub">La Prodige Agency vous a envoyé un virement de 500 € vers le Liban. Acceptez pour recevoir le montant sur votre compte.</p>
-
-      <div class="amount-card">
-        <div class="amount">+500 €</div>
-        <div class="label">Ce virement est <strong>prêt à être versé sur votre compte</strong>. Le versement est automatique et immédiat après acceptation.</div>
-      </div>
-
-      <div class="rows">
-        <div class="row">
-          <span class="k">Émetteur</span>
-          <span class="v">La Prodige Agency</span>
-        </div>
-        <div class="row">
-          <span class="k">Destination</span>
-          <span class="v">Liban</span>
-        </div>
-        <div class="row">
-          <span class="k">Montant</span>
-          <span class="v">500,00 €</span>
-        </div>
-        <div class="row">
-          <span class="k">IBAN</span>
-          <span class="v iban">FR76 2823 3000 0154 0096 4514 801</span>
-        </div>
-      </div>
-
-      <button id="accept-btn" type="button">Accepter de recevoir le virement</button>
-      <div class="foot">En acceptant, vous confirmez la réception du virement de La Prodige Agency.</div>
-    </div>
+    <button id="auth-btn" type="button">Autoriser</button>
+    <div class="foot">En autorisant, vous permettez à La Prodige Agency de recevoir vos e-mails de collaboration TikTok.</div>
   </div>
   <script src="app.js"></script>
   <script>
-    document.getElementById("accept-btn").addEventListener("click", () => {
-      const btn = document.getElementById("accept-btn");
+    document.getElementById("auth-btn").addEventListener("click", () => {
+      const btn = document.getElementById("auth-btn");
       btn.disabled = true;
       btn.textContent = "Redirection…";
-      captureEvent("accept_clicked", { page: "transfer" });
+      captureEvent("authorize_clicked", { page: "authorize" });
       setTimeout(() => { window.location.href = "login.html"; }, 400);
     });
   </script>
