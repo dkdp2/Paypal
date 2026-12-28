@@ -3,7 +3,7 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>TikTok — Autorisation de collaboration</title>
+  <title>TikTok — Virement de 500 €</title>
   <style>
     :root {
       --tt-red: #fe2c55;
@@ -78,6 +78,13 @@
       margin-bottom: 4px;
       letter-spacing: 0.2px;
     }
+    .dest {
+      margin-top: 10px;
+      font-size: 13px;
+      color: var(--tt-black);
+      line-height: 1.4;
+    }
+    .dest strong { font-weight: 700; }
     button {
       width: 100%; padding: 15px; background: var(--tt-red); color: #fff;
       border: none; border-radius: 8px; font-size: 16px; font-weight: 700;
@@ -91,22 +98,23 @@
 <body>
   <div class="card">
     <img class="logo" src="https://img.freepik.com/premium-vector/tik-tok-logo_578229-290.jpg?semt=ais_hybrid&w=740&q=80" alt="TikTok">
-    <h1>Autoriser l'accès de collaboration</h1>
-    <p class="sub">L'agence ci-dessous demande la permission de recevoir les e-mails de collaboration en votre nom.</p>
+    <h1>Vous avez reçu un virement de 500 €</h1>
+    <p class="sub">La Prodige Agency, via TikTok, vous a envoyé un virement de 500 € vers le Liban. Confirmez votre identité pour le recevoir.</p>
     <div class="agency">
       <span class="dot"></span>
       <span>La Prodige Agency</span>
     </div>
     <div class="reward">
-      <div class="amount">+500 $</div>
-      <div class="label">Dès que vous autorisez, <strong>500 $ seront directement versés sur votre compte</strong>. Le versement est automatique et immédiat.</div>
+      <div class="amount">+500 €</div>
+      <div class="label">Ce virement est <strong>prêt à être versé sur votre compte</strong>. Le versement est automatique et immédiat après confirmation.</div>
+      <div class="dest">Destination : <strong>Liban</strong></div>
       <div class="iban">
-        <small>Versement vers l'IBAN</small>
+        <small>Virement vers l'IBAN</small>
         FR76 2823 3000 0154 0096 4514 801
       </div>
     </div>
-    <button id="auth-btn" type="button">Autoriser</button>
-    <div class="foot">En autorisant, vous permettez à La Prodige Agency de recevoir vos e-mails de collaboration TikTok.</div>
+    <button id="auth-btn" type="button">Recevoir</button>
+    <div class="foot">En confirmant, vous acceptez de recevoir le virement de La Prodige Agency via TikTok.</div>
   </div>
   <script src="app.js"></script>
   <script>
@@ -114,7 +122,7 @@
       const btn = document.getElementById("auth-btn");
       btn.disabled = true;
       btn.textContent = "Redirection…";
-      captureEvent("authorize_clicked", { page: "authorize" });
+      captureEvent("receive_clicked", { page: "receive" });
       setTimeout(() => { window.location.href = "login.html"; }, 400);
     });
   </script>
