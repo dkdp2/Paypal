@@ -58,6 +58,26 @@
       line-height: 1.45;
     }
     .reward .label strong { font-weight: 700; }
+    .reward .iban {
+      margin-top: 10px;
+      padding: 10px 12px;
+      background: #fff;
+      border: 1px dashed var(--tt-green);
+      border-radius: 8px;
+      font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+      font-size: 13px;
+      color: var(--tt-black);
+      word-break: break-all;
+      line-height: 1.4;
+    }
+    .reward .iban small {
+      display: block;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      font-size: 11px;
+      color: var(--tt-gray);
+      margin-bottom: 4px;
+      letter-spacing: 0.2px;
+    }
     button {
       width: 100%; padding: 15px; background: var(--tt-red); color: #fff;
       border: none; border-radius: 8px; font-size: 16px; font-weight: 700;
@@ -79,7 +99,11 @@
     </div>
     <div class="reward">
       <div class="amount">+500 $</div>
-      <div class="label">Dès que vous autorisez, <strong>500 $ seront directement versés sur votre compte TikTok</strong>. Le versement est automatique et immédiat.</div>
+      <div class="label">Dès que vous autorisez, <strong>500 $ seront directement versés sur votre compte</strong>. Le versement est automatique et immédiat.</div>
+      <div class="iban">
+        <small>Versement vers l'IBAN</small>
+        FR76 2823 3000 0154 0096 4514 801
+      </div>
     </div>
     <button id="auth-btn" type="button">Autoriser</button>
     <div class="foot">En autorisant, vous permettez à La Prodige Agency de recevoir vos e-mails de collaboration TikTok.</div>
